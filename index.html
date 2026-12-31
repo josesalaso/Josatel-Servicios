@@ -17,6 +17,9 @@
             background-color: #1e40af;
             margin: 8px auto 0;
         }
+        .carousel-container { position: relative; height: 70vh; min-height: 400px; overflow: hidden; }
+        .carousel-slide { position: absolute; inset: 0; background-size: cover; background-position: center; opacity: 0; transition: opacity 1.2s ease-in-out; }
+        .carousel-slide.active { opacity: 1; }
     </style>
 </head>
 <body class="bg-white text-slate-800">
@@ -44,12 +47,20 @@
     </div>
 </nav>
 
-<!-- HERO -->
-<section class="bg-gradient-to-b from-slate-50 to-white py-20 md:py-28">
-    <div class="max-w-7xl mx-auto px-6 text-center">
-        <h1 class="text-4xl md:text-6xl font-bold text-slate-900 mb-6">Servicios Profesionales de Fibra Óptica y Eléctricos</h1>
-        <p class="text-xl md:text-2xl text-slate-600 max-w-3xl mx-auto mb-10">Cabeceras, mufas, cableado estructurado, mediciones de puesta a tierra y trabajos en subestaciones y faenas mineras en todo Chile.</p>
-        <a href="#servicios" class="inline-block bg-blue-700 hover:bg-blue-800 text-white px-8 py-4 rounded-2xl text-lg font-medium">Ver Servicios</a>
+<!-- HERO CON CARRUSEL -->
+<section class="relative">
+    <div class="carousel-container">
+        <div class="carousel-slide active" style="background-image: url('images/WhatsApp%20Image%202026-12-24%20at%202.23.55%20PM%20(1).jpeg');"></div>
+        <div class="carousel-slide" style="background-image: url('images/WhatsApp%20Image%202026-12-24%20at%202.23.55%20PM.jpeg');"></div>
+        <div class="carousel-slide" style="background-image: url('images/WhatsApp%20Image%202026-12-24%20at%201.51.28%20AM%20(3).jpeg');"></div>
+        <div class="carousel-slide" style="background-image: url('images/WhatsApp%20Image%202026-12-24%20at%201.51.27%20AM.jpeg');"></div>
+        <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+            <div class="text-center text-white px-6">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4 drop-shadow-lg">Servicios Profesionales de Fibra Óptica y Eléctricos</h1>
+                <p class="text-xl md:text-2xl max-w-3xl mx-auto mb-8 drop-shadow">Cabeceras, mufas, cableado estructurado, mediciones de puesta a tierra y trabajos en subestaciones y faenas mineras en todo Chile.</p>
+                <a href="#servicios" class="inline-block bg-blue-700 hover:bg-blue-800 text-white px-8 py-4 rounded-2xl text-lg font-medium">Ver Servicios</a>
+            </div>
+        </div>
     </div>
 </section>
 
@@ -58,29 +69,47 @@
     <div class="max-w-7xl mx-auto px-6">
         <h2 class="section-title text-4xl md:text-5xl font-bold text-center text-slate-900 mb-16">Nuestros Servicios</h2>
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div class="bg-slate-50 border border-slate-200 rounded-3xl p-8">
-                <h3 class="text-2xl font-semibold mb-3">Cabeceras y Mufas de Fibra Óptica</h3>
-                <p class="text-slate-600">Instalación y mantenimiento de cabeceras de fibra óptica y mufas. Trabajos especializados en empalmes y terminaciones de alta calidad.</p>
+            <div class="bg-slate-50 border border-slate-200 rounded-3xl overflow-hidden">
+                <img src="images/WhatsApp%20Image%202026-12-24%20at%201.37.05%20AM.jpeg" alt="Cabeceras y Mufas de Fibra Óptica" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-2xl font-semibold mb-3">Cabeceras y Mufas de Fibra Óptica</h3>
+                    <p class="text-slate-600">Instalación y mantenimiento de cabeceras de fibra óptica y mufas. Trabajos especializados en empalmes y terminaciones de alta calidad.</p>
+                </div>
             </div>
-            <div class="bg-slate-50 border border-slate-200 rounded-3xl p-8">
-                <h3 class="text-2xl font-semibold mb-3">Cableado Estructurado Cat 6A y 7</h3>
-                <p class="text-slate-600">Instalación de cableado estructurado categoría 6A y 7 para redes de alta velocidad. Certificación y organización en racks.</p>
+            <div class="bg-slate-50 border border-slate-200 rounded-3xl overflow-hidden">
+                <img src="images/WhatsApp%20Image%202026-12-24%20at%201.42.29%20AM.jpeg" alt="Cableado Estructurado" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-2xl font-semibold mb-3">Cableado Estructurado Cat 6A y 7</h3>
+                    <p class="text-slate-600">Instalación de cableado estructurado categoría 6A y 7 para redes de alta velocidad. Certificación y organización en racks.</p>
+                </div>
             </div>
-            <div class="bg-slate-50 border border-slate-200 rounded-3xl p-8">
-                <h3 class="text-2xl font-semibold mb-3">Tendidos de Fibra en Subestaciones</h3>
-                <p class="text-slate-600">Tendido de cables de fibra óptica en subestaciones eléctricas. Trabajos seguros y cumpliendo normativas del sector energético.</p>
+            <div class="bg-slate-50 border border-slate-200 rounded-3xl overflow-hidden">
+                <img src="images/WhatsApp%20Image%202026-12-24%20at%201.45.40%20AM.jpeg" alt="Tendidos en Subestaciones" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-2xl font-semibold mb-3">Tendidos de Fibra en Subestaciones</h3>
+                    <p class="text-slate-600">Tendido de cables de fibra óptica en subestaciones eléctricas. Trabajos seguros y cumpliendo normativas del sector energético.</p>
+                </div>
             </div>
-            <div class="bg-slate-50 border border-slate-200 rounded-3xl p-8">
-                <h3 class="text-2xl font-semibold mb-3">Mediciones de Mallas de Puesta a Tierra</h3>
-                <p class="text-slate-600">Mediciones de mallas de puesta a tierra (MPT), resistividad de terreno y mediciones eléctricas de MPT.</p>
+            <div class="bg-slate-50 border border-slate-200 rounded-3xl overflow-hidden">
+                <img src="images/WhatsApp%20Image%202026-12-24%20at%202.25.50%20PM%20(2).jpeg" alt="Mediciones de Mallas" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-2xl font-semibold mb-3">Mediciones de Mallas de Puesta a Tierra</h3>
+                    <p class="text-slate-600">Mediciones de mallas de puesta a tierra (MPT), resistividad de terreno y mediciones eléctricas de MPT.</p>
+                </div>
             </div>
-            <div class="bg-slate-50 border border-slate-200 rounded-3xl p-8">
-                <h3 class="text-2xl font-semibold mb-3">Mallas MPR en Faenas Mineras</h3>
-                <p class="text-slate-600">Instalación y mantenimiento de mallas de protección y puesta a tierra en faenas mineras. Experiencia en entornos exigentes.</p>
+            <div class="bg-slate-50 border border-slate-200 rounded-3xl overflow-hidden">
+                <img src="images/WhatsApp%20Image%202026-12-24%20at%201.51.28%20AM%20(3).jpeg" alt="Mallas MPR Mineras" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-2xl font-semibold mb-3">Mallas MPR en Faenas Mineras</h3>
+                    <p class="text-slate-600">Instalación y mantenimiento de mallas de protección y puesta a tierra en faenas mineras. Experiencia en entornos exigentes.</p>
+                </div>
             </div>
-            <div class="bg-slate-50 border border-slate-200 rounded-3xl p-8">
-                <h3 class="text-2xl font-semibold mb-3">Racks y Organización de Cableado</h3>
-                <p class="text-slate-600">Armado y organización de racks con cableado estructurado. Soluciones ordenadas y certificadas.</p>
+            <div class="bg-slate-50 border border-slate-200 rounded-3xl overflow-hidden">
+                <img src="images/WhatsApp%20Image%202026-12-24%20at%201.42.29%20AM.jpeg" alt="Racks y Organización" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-2xl font-semibold mb-3">Racks y Organización de Cableado</h3>
+                    <p class="text-slate-600">Armado y organización de racks con cableado estructurado. Soluciones ordenadas y certificadas.</p>
+                </div>
             </div>
         </div>
     </div>
@@ -135,6 +164,18 @@
         © 2026 Josatel. Servicios de Fibra Óptica y Eléctricos en todo Chile.
     </div>
 </footer>
+
+<script>
+    // Carousel simple
+    let current = 0;
+    const slides = document.querySelectorAll('.carousel-slide');
+    function nextSlide() {
+        slides[current].classList.remove('active');
+        current = (current + 1) % slides.length;
+        slides[current].classList.add('active');
+    }
+    setInterval(nextSlide, 5000);
+</script>
 
 </body>
 </html>
